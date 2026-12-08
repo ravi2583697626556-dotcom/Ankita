@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Ankita 🌸</title>
+<meta name="claude:search" content="A pink and blue birthday celebration page for Ankita with a developing-polaroid loading screen, a polaroid photo fan hero, photo gallery with saree and casual looks, a scrolling film strip and an interactive cake with candles to blow out. Similar to a digital birthday card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<audio id="bgm" src="a.mp3" loop preload="auto"></audio>
+<button id="music" type="button" hidden aria-label="Play music">🎵</button>
+
+<div id="loader" role="status" aria-live="polite">
+  <div id="deco" aria-hidden="true"></div>
+  <div class="rays" aria-hidden="true"></div><i class="ring"></i><i class="ring b"></i>
+  <p class="ht" id="ht" aria-hidden="true"></p>
+  <div class="pol" id="pol"><div class="mp" style="--x:-92px;--y:10px;--r:-15deg;--dl:1.2s"><img data-k="p6" alt=""></div><div class="mp" style="--x:92px;--y:6px;--r:14deg;--dl:1.45s"><img data-k="p14" alt=""></div><div class="mp" style="--x:-48px;--y:-12px;--r:-6deg;--dl:1.7s"><img data-k="p10" alt=""></div><div class="mp" style="--x:50px;--y:-10px;--r:7deg;--dl:1.95s"><img data-k="p3" alt=""></div><div class="ph"><img data-k="p4" id="lph" alt=""></div><span>Ankita</span></div>
+  <div class="lt">
+    <button id="open" type="button" class="open">Tap to open 🎁</button>
+    <small id="msg">A surprise is waiting for you…</small>
+  </div>
+  <div class="flash"></div>
+</div>
+<canvas id="cf" aria-hidden="true"></canvas>
+<div id="petals" aria-hidden="true"></div>
+
+<main>
+  <header class="hero">
+    <p class="script">Happy Birthday</p>
+    <h1 id="name" aria-label="Ankita"></h1>
+    <div class="fan">
+      <figure class="" style="--r:-13deg;--d:0s"><img data-k="p6" alt="Ankita"><figcaption>sunny</figcaption></figure>
+      <figure class="" style="--r:-6deg;--d:-1s"><img data-k="p4" alt="Ankita"><figcaption>smile</figcaption></figure>
+      <figure class="mid" style="--r:0deg;--d:-2s"><img data-k="p3" alt="Ankita"><figcaption>queen</figcaption></figure>
+      <figure class="" style="--r:6deg;--d:-3s"><img data-k="p14" alt="Ankita"><figcaption>grace</figcaption></figure>
+      <figure class="" style="--r:13deg;--d:-4s"><img data-k="p10" alt="Ankita"><figcaption>bloom</figcaption></figure>
+    </div>
+    <p class="lead">Today the whole world gets to celebrate you.</p>
+  </header>
+
+  <section class="rv">
+    <h2 class="t">A little note for you</h2>
+    <p class="note">Some people make every photo brighter, every plan better and every ordinary day feel like a celebration. That’s you. Thank you for the laughs, the chaos and the kindness. Here’s to a year as bright as your smile.</p>
+  </section>
+
+  <section class="rv moods">
+    <h2 class="t">Three moods of Ankita</h2>
+    <p class="sub">Tap any photo to see it bigger.</p>
+    <article class="mood m1">
+      <header><span class="no">01</span><h3>Cool &amp; casual</h3><p>Jeans, a white shirt and zero effort.</p></header>
+      <div class="look" id="m1"></div>
+    </article>
+    <article class="mood m2">
+      <header><span class="no">02</span><h3>Saree days</h3><p>Pure grace, from the drape to the smile.</p></header>
+      <div class="arches" id="m2"></div>
+    </article>
+    <article class="mood m3">
+      <header><span class="no">03</span><h3>Floral &amp; dreamy</h3><p>Soft light, pink petals and good vibes.</p></header>
+      <div class="scrap" id="m3"></div>
+    </article>
+  </section>
+
+  <section class="strip" aria-label="Photo film strip"><div id="strip"></div></section>
+
+  <section class="rv">
+    <h2 class="t">Why you’re awesome</h2>
+    <p class="sub">Just a few of the reasons.</p>
+    <div class="rs">
+      <div class="rc"><img data-k="p4" alt=""><div><b>Your smile</b><p>It makes everyone around you smile too.</p></div></div>
+      <div class="rc"><img data-k="p3" alt=""><div><b>Your fun</b><p>Every trip with you becomes a story.</p></div></div>
+      <div class="rc"><img data-k="p14" alt=""><div><b>Your grace</b><p>Nobody wears a saree like you do.</p></div></div>
+    </div>
+  </section>
+
+  <section id="cake" class="rv">
+    <h2 class="t">Make a wish</h2>
+    <p class="sub" id="hint">Tap the candles to blow them out.</p>
+    <div class="cake" id="cakebox">
+      <button type="button" aria-label="Blow out the candles">
+        <svg viewBox="0 0 240 240">
+          <g id="cds"></g>
+          <rect x="60" y="92" width="120" height="44" rx="9" fill="#f6a5b8"/>
+          <path d="M60 100q10 16 20 0t20 0 20 0 20 0 20 0 20 0v-4H60z" fill="#fff7f1"/>
+          <rect x="36" y="136" width="168" height="48" rx="9" fill="#8fb4d6"/>
+          <path d="M36 144q10 18 21 0t21 0 21 0 21 0 21 0 21 0 21 0 21 0v-4H36z" fill="#fff7f1"/>
+          <rect x="14" y="184" width="212" height="46" rx="9" fill="#e8758f"/>
+          <path d="M14 192q10 18 21 0t21 0 21 0 21 0 21 0 21 0 21 0 21 0 21 0 21 0v-4H14z" fill="#f2c066"/>
+          <g fill="#c8324f"><circle cx="90" cy="88" r="6"/><circle cx="150" cy="88" r="6"/></g>
+          <g fill="#fff7f1"><circle cx="50" cy="162" r="3"/><circle cx="100" cy="165" r="3"/><circle cx="150" cy="163" r="3"/><circle cx="190" cy="161" r="3"/><circle cx="50" cy="212" r="3"/><circle cx="120" cy="214" r="3"/><circle cx="190" cy="212" r="3"/></g>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <footer>
+    <p class="script">With best wishes</p>
+    <p>Happy Birthday, Ankita. Keep shining ✨</p>
+  </footer>
+</main>
+
+<div id="lb" aria-hidden="true"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">‹</button><img alt=""><button class="nx" aria-label="Next">›</button></div>
+<script src="script.js"></script>
+</body>
+</html>
